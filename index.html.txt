@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutureWise | Finance & Law for Young People</title>
+  <meta
+    name="description"
+    content="Helping young people understand money, contracts, scams, and smart financial decisions."
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="#" class="logo">FutureWise</a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#topics">Topics</a></li>
+        <li><a href="#articles">Articles</a></li>
+        <li><a href="#mission">Mission</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Finance + Law for Young People</p>
+        <h1>Making money and legal decisions easier to understand.</h1>
+        <p class="hero-description">
+          We break down student finance, contracts, scams, budgeting, and
+          everyday money decisions in a simple and practical way.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#articles" class="btn btn-primary">Read Articles</a>
+          <a href="#about" class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h2>What we help with</h2>
+        <ul>
+          <li>Understanding student loans</li>
+          <li>Spotting online financial scams</li>
+          <li>Explaining contracts in plain English</li>
+          <li>Building better money habits</li>
+        </ul>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <div class="section-heading">
+        <p class="section-label">About</p>
+        <h2>Why this project exists</h2>
+      </div>
+
+      <div class="card">
+        <p>
+          FutureWise is a student-led project focused on helping young people
+          understand the financial and legal decisions that affect their lives.
+          From subscriptions and contracts to budgeting and scams, we want to
+          make complicated topics feel clear, useful, and accessible.
+        </p>
+      </div>
+    </section>
+
+    <section id="topics" class="section">
+      <div class="section-heading">
+        <p class="section-label">Topics</p>
+        <h2>Explore our key areas</h2>
+      </div>
+
+      <div class="grid">
+        <article class="info-card">
+          <h3>Student Finance</h3>
+          <p>
+            Learn the basics of loans, university costs, repayment, and how to
+            make informed choices.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <h3>Contracts</h3>
+          <p>
+            Understand the terms behind subscriptions, phone plans, housing, and
+            other agreements before signing.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <h3>Scams</h3>
+          <p>
+            Find out how online scams work, what warning signs to watch for, and
+            how to protect yourself.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <h3>Money Skills</h3>
+          <p>
+            Build confidence with budgeting, saving, spending, and smarter daily
+            financial decisions.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="articles" class="section">
+      <div class="section-heading">
+        <p class="section-label">Articles</p>
+        <h2>Start here</h2>
+      </div>
+
+      <div class="grid">
+        <article class="article-card">
+          <span class="tag">Guide</span>
+          <h3>What Students Should Know Before Taking on Debt</h3>
+          <p>
+            A beginner-friendly look at borrowing, repayments, and how debt can
+            affect your future choices.
+          </p>
+          <a href="#" class="text-link">Read more →</a>
+        </article>
+
+        <article class="article-card">
+          <span class="tag">Explainer</span>
+          <h3>How Subscription Contracts Catch People Out</h3>
+          <p>
+            Learn why automatic renewals, hidden terms, and cancellation rules
+            matter more than most people realise.
+          </p>
+          <a href="#" class="text-link">Read more →</a>
+        </article>
+
+        <article class="article-card">
+          <span class="tag">Awareness</span>
+          <h3>How to Spot Fake Investing Advice Online</h3>
+          <p>
+            A practical introduction to online red flags, unrealistic claims,
+            and common scam tactics.
+          </p>
+          <a href="#" class="text-link">Read more →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="mission" class="section">
+      <div class="section-heading">
+        <p class="section-label">Mission</p>
+        <h2>Our long-term goal</h2>
+      </div>
+
+      <div class="card mission-card">
+        <p>
+          We want to build a trusted platform that helps young people make
+          smarter choices about money and understand the legal side of everyday
+          decisions. Our aim is to turn confusing topics into clear knowledge
+          that genuinely helps people in real life.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built by two Year 12 students with an interest in finance and law.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
